@@ -1,1 +1,1 @@
-Welcome to the snax wiki!
+1. [config.ini](https://github.com/SnaxFoundation/snax/wiki/config.ini)
