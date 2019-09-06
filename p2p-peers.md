@@ -1,7 +1,7 @@
 Add to the end of your config.ini:
 ```
 p2p-peer-address=92.53.79.186:9876
-p2p-peer-address=54.71.79.75:9876
+p2p-peer-address=18.194.132.186:9876
 p2p-peer-address=80.66.90.29:9876
 p2p-peer-address=92.53.79.190:9876
 p2p-peer-address=snax.eossweden.eu:9022
