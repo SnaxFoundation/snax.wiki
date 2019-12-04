@@ -1,9 +1,14 @@
 Add to the end of your config.ini:
 ```
-p2p-peer-address=18.194.132.186:9876
-p2p-peer-address=80.66.90.29:9876
-p2p-peer-address=92.53.79.186:9876
+p2p-peer-address=92.53.79.187:9876
 p2p-peer-address=92.53.79.190:9876
+p2p-peer-address=80.66.90.29:9876
+p2p-peer-address=92.53.79.187:9877
+p2p-peer-address=92.53.79.187:9878
+p2p-peer-address=92.53.79.187:9879
+p2p-peer-address=92.53.79.187:9880
+p2p-peer-address=92.53.79.190:9877
+p2p-peer-address=80.66.90.29:9877
 p2p-peer-address=snax.eossweden.eu:9022
 p2p-peer-address=snax-mainnet-p2p.eosarabia.one:7883
 p2p-peer-address=snax-peer1.eoskh.com:8977
